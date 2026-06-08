@@ -50,6 +50,23 @@ A growing AI prompt platform helping users:
 
 ---
 
+## 🕵️ AI Debugging & Browser Analytics
+
+### 🔗 [HistoryGPT](https://historygpt.xyz)
+AI-powered toolkit to analyze HAR files, browser history, and network logs — all processed in the browser:
+- HAR Analyzer, Network Waterfall & Compare HAR
+- AI Debug Assistant, Root Cause Analysis & Session Replay
+- Browser History Search & Productivity Dashboard
+- API Error Detective, Performance Auditor & Privacy/Cookie Scanner
+- Free utilities: JSON Beautifier, JWT Decoder, Base64, cURL & Postman generators
+
+🧩 **[HistoryGPT Browser Connector](https://chromewebstore.google.com/detail/femimodaadcjimfmcanfjnogpopiblfg)** — published Chrome extension for one-click browser history import, open-tab capture, and on-demand HAR network recording.
+
+### Tech Used
+`React` `Vite` `Cloudflare Workers` `Gemini AI` `Chrome Extension (MV3)`
+
+---
+
 # 🏢 Enterprise & SaaS Products
 
 ## 📊 Lead Management System
@@ -108,7 +125,7 @@ Complete HR & employee management solution:
 
 ## Database & Cloud
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,azure,aws,docker,firebase" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,azure,aws,docker,firebase,cloudflare" />
 </p>
 
 ## Tools & Others
@@ -121,6 +138,8 @@ Complete HR & employee management solution:
 # 🔥 Current Focus
 
 - AI SaaS Products
+- AI Debugging & Browser Analytics Tools
+- Browser Extensions (Chrome MV3)
 - Automation Systems
 - Web3 & Solidity
 - Mobile Device Management Platform
@@ -139,8 +158,11 @@ Complete HR & employee management solution:
 ✔ Authentication & Security
 ✔ PDF Processing Systems
 ✔ AI Integrations
+✔ Browser Extension Development
+✔ HAR / Network Analysis Tooling
 ✔ Scalable Backend Systems
 ✔ Dashboard Development
 ✔ Recruitment Platforms
 ✔ CRM Development
 ✔ Cloud Infrastructure
+```
