@@ -21,6 +21,7 @@ Building scalable SaaS platforms, automation systems, AI tools, and enterprise w
   - Recruitment Systems
   - Invoice Management
   - PDF & Productivity Tools
+  - Website & Uptime Monitoring
   - AI Applications
   - Web3 & Solidity
 
@@ -31,12 +32,38 @@ Building scalable SaaS platforms, automation systems, AI tools, and enterprise w
 ## 📄 PDF & Productivity Tools
 
 ### 🔗 [QuickerPDF](https://quickerpdf.com)
-AI-powered PDF utilities platform with tools for:
-- PDF Conversion
+Privacy-first PDF utilities platform — **100% client-side processing** (no uploads, no server storage):
+
+- PDF Conversion (PDF ↔ Word, JPG, PNG, and more)
 - PDF Compression
-- Merge & Split PDFs
+- Merge, Split & Extract Pages
 - Image to PDF
-- Productivity utilities
+- Watermark & Password Protect
+- **✍️ eSign PDF** — draw, type, or upload signature images; place signatures on any page and download locally
+- PDF Metadata Analyzer & Resume Job Matcher
+- Productivity utilities & 190+ SEO guides
+
+### Tech Used
+`React` `Vite` `pdf-lib` `PDF.js` `Cloudflare Workers` `PWA`
+
+---
+
+## 📡 Website Monitoring & Uptime Tools
+
+### 🔗 [Qikot](https://qikot.com)
+Free public monitoring toolkit for developers, agencies, and site owners — **no signup required**:
+
+- Website Down Checker & Uptime Monitor
+- SSL / TLS Certificate Expiry Checker
+- Domain Expiry Lookup (RDAP)
+- DNS Propagation Checker
+- HTTP Header Checker & Ping Test
+- Internet Speed Test & IP Lookup
+- **Status Page Builder** — shareable live status links
+- 180+ monitoring guides & playbooks (uptime, SSL, DNS, incidents)
+
+### Tech Used
+`React` `Vite` `Cloudflare Workers` `Wrangler`
 
 ---
 
@@ -140,6 +167,8 @@ Complete HR & employee management solution:
 - AI SaaS Products
 - AI Debugging & Browser Analytics Tools
 - Browser Extensions (Chrome MV3)
+- Privacy-first PDF & eSign tooling
+- Free website monitoring & status page platforms
 - Automation Systems
 - Web3 & Solidity
 - Mobile Device Management Platform
@@ -156,7 +185,8 @@ Complete HR & employee management solution:
 ✔ React Ecosystem
 ✔ REST APIs
 ✔ Authentication & Security
-✔ PDF Processing Systems
+✔ PDF Processing & eSign Systems
+✔ Website Monitoring & SSL Tooling
 ✔ AI Integrations
 ✔ Browser Extension Development
 ✔ HAR / Network Analysis Tooling
@@ -164,9 +194,5 @@ Complete HR & employee management solution:
 ✔ Dashboard Development
 ✔ Recruitment Platforms
 ✔ CRM Development
-✔ Cloud Infrastructure
+✔ Cloud Infrastructure (Cloudflare Workers)
 ```
-
-
-
-please add the mising projects of mine qikot and give me updated read me and make sure to add esign feature for quicker pdf
